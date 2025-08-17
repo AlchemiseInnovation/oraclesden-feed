@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Oracle’s Den Matchday Feed</title>
+    <link>https://oraclesden.com</link>
+    <description>Fantasy football matchday updates, lore drops, and commentary from the Oracle’s Den multiverse</description>
+    <language>en-gb</language>
+
+    <!-- Match Preview -->
+    <item>
+      <title>Matchday 4 Preview: Serpents vs. Ravens</title>
+      <link>https://oraclesden.com/matchday-4-preview</link>
+      <description>The Oracle foresees a storm. The Serpents coil, the Ravens circle. Who will strike first?</description>
+      <pubDate>Sat, 16 Aug 2025 10:00:00 GMT</pubDate>
+      <guid>https://oraclesden.com/matchday-4-preview</guid>
+    </item>
+
+    <!-- Live Commentary -->
+    <item>
+      <title>Live Update: Ravens intercept prophecy!</title>
+      <link>https://oraclesden.com/matchday-4-live</link>
+      <description>🧙‍♂️ The Ravens snatch a pick-six under the shadow of the Oracle’s Eye. Momentum shifts.</description>
+      <pubDate>Sun, 17 Aug 2025 14:30:00 GMT</pubDate>
+      <guid>https://oraclesden.com/matchday-4-live#intercept</guid>
+    </item>
+
+    <!-- Post-Match Recap -->
+    <item>
+      <title>Final Whistle: Ravens Triumph in the Reckoning</title>
+      <link>https://oraclesden.com/matchday-4-recap</link>
+      <description>⚔️ Final score: Ravens 27 – Serpents 21. MVP: Kael the Stormcaller. Merch drop incoming.</description>
+      <pubDate>Sun, 17 Aug 2025 16:00:00 GMT</pubDate>
+      <guid>https://oraclesden.com/matchday-4-recap</guid>
+    </item>
+  </channel>
+</rss>
